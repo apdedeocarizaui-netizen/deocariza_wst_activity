@@ -1,46 +1,84 @@
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    font-family: Georgia, serif;
+    color: #fff;
     margin: 0;
     height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    background: #0d2218 url("https://i.pinimg.com/1200x/df/02/b9/df02b991e5e91c99441dc0fa28b0a5aa.jpg") center / cover no-repeat;
 }
+
 h1 {
-    color:black;
+    font-weight: normal;
 }
+
+/* Frosted glass card */
 form {
-    background-color: rgb(36, 113, 255) ;
-    width: 300px;
+    width: 340px;
+    max-width: 90%;
     padding: 30px;
-    border-radius: 8px;
-    box-shadow: 0 2px 10px rgba(red, green, blue, alpha);
+    box-sizing: border-box;
+    background: rgba(13, 34, 24, 0.45);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 14px;
 }
+
 label {
-    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
 }
 
 input {
     width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
+    padding: 12px;
+    margin-bottom: 20px;
     box-sizing: border-box;
-}
-button {
-    width: 100%;
-    padding: 10px;
-    background-color: #1e3a8a;
     color: #fff;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Eye button inside the password box */
+form div {
+    position: relative;
+}
+
+form div input {
+    padding-right: 44px;
+}
+
+#eye {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 0;
+    background: none;
     border: none;
-    border-radius: 4px;
     cursor: pointer;
 }
-button:hover {
-    background-color: #162c6b;
+
+/* Login button */
+button[type="submit"] {
+    width: 100%;
+    margin-top: 14px;
+    padding: 13px;
+    font-weight: bold;
+    color: #fff;
+    background: #2f5d46;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
 }
 
-
+button[type="submit"]:hover {
+    background: #234736;
+}
